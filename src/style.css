@@ -1,2 +1,9 @@
+@import "@fontsource-variable/bodoni-moda-sc";
+@import "@fontsource-variable/libre-bodoni";
 @import "tailwindcss";
 @plugin "daisyui";
+
+@theme {
+  --font-titre: "Bodoni Moda SC Variable", serif;
+  --font-texte: "Libre Bodoni Variable", serif;
+}

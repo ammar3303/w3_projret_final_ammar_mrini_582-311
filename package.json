@@ -15,6 +15,8 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
+    "@fontsource-variable/bodoni-moda-sc": "^5.3.0",
+    "@fontsource-variable/libre-bodoni": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
