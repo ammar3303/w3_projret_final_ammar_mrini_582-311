@@ -1,30 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-theme="luxury">
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>w3_projret_final_ammar_mrini_582-311</title>
+  <title>Mafia the old country</title>
+  <link rel="icon" type="image/png" href="/src/assets/images/logo.png" />
 </head>
 
 <body>
   <header>
-    <div class="navbar --color-base-100 shadow-sm grid grid-cols-3">
-      <div id="logo"><img id="image" src="src/assets/images/logo.png" alt="logo" /></div>
-      <div class="grid grid-cols-3 gap-4  items-center">
-        <a href="/index.html">Accueil</a>
-        <a href="/contact.html">contact</a>
-        <a href="/jeu.html">jeu</a>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <a href="/video.html" id="logo">
+          <img id="image" src="/src/assets/images/logo.png" alt="logo" class="h-10 w-auto" />
+        </a>
+      </div>
+      <div class="navbar-center">
+        <ul class="menu menu-horizontal gap-2 px-1">
+          <li><a href="/index.html" class="btn btn-ghost">Accueil</a></li>
+          <li><a href="/contact.html" class="btn btn-ghost">Contact</a></li>
+          <li><a href="/jeu.html" class="btn btn-ghost">Jeu</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-2">
+        <button class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Lecture du son">
+          <span class="icon-play"></span>
+        </button>
+
+        <label class="swap swap-rotate btn btn-ghost btn-circle">
+          <input type="checkbox" class="theme-controller" value="retro" />
+          <span class="swap-off icon-sun"></span>
+          <span class="swap-on icon-moon"></span>
+        </label>
       </div>
     </div>
-
   </header>
   <main>
-    <div>ici le jeux</div>
+    <div>jeux</div>
   </main>
   <footer>
-    <div>Projet étudiant réalisé par Prénom Nom.
+    <div>Projet étudiant réalisé par Ammar Mrini.
       Techniques d'intégration multimédia, Collège Montmorency.
       Non affilié aux titulaires des droits.</div>
   </footer>

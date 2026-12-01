@@ -1,7 +1,11 @@
 @import "@fontsource-variable/bodoni-moda-sc";
 @import "@fontsource-variable/libre-bodoni";
 @import "tailwindcss";
-@plugin "daisyui";
+@import "lucide-static/font/lucide.css";
+
+@plugin "daisyui" {
+  themes: luxury --default, retro;
+}
 
 @theme {
   --font-titre: "Bodoni Moda SC Variable", serif;

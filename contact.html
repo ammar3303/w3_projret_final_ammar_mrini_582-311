@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" data-theme="luxury">
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>w3_projret_final_ammar_mrini_582-311</title>
+  <title>Mafia the old country</title>
+  <link rel="icon" type="image/png" href="/src/assets/images/logo.png" />
 </head>
 
 <body>
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <div class="dropdown">
-          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-            <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-              stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
-            </svg>
-          </div>
-          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="/index.html">Accueil</a></li>
-            <li><a href="/jeu.html">jeu</a></li>
-            <li><a href="/contact.html">contact</a></li>
-          </ul>
-        </div>
-        <a href="/" class="btn btn-ghost text-xl">daisyUI</a>
+        <a href="/video.html" id="logo">
+          <img id="image" src="/src/assets/images/logo.png" alt="logo" class="h-10 w-auto" />
+        </a>
       </div>
-      <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1">
-          <li><a href="/index.html">Accueil</a></li>
-          <li><a href="/jeu.html">jeu</a></li>
-          <li><a href="/contact.html">contact</a></li>
+      <div class="navbar-center">
+        <ul class="menu menu-horizontal gap-2 px-1">
+          <li><a href="/index.html" class="btn btn-ghost">Accueil</a></li>
+          <li><a href="/contact.html" class="btn btn-ghost">Contact</a></li>
+          <li><a href="/jeu.html" class="btn btn-ghost">Jeu</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a href="/action" class="btn">Button</a>
+      <div class="navbar-end gap-2">
+        <button class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Lecture du son">
+          <span class="icon-play"></span>
+        </button>
+
+        <label class="swap swap-rotate btn btn-ghost btn-circle">
+          <input type="checkbox" class="theme-controller" value="retro" />
+          <span class="swap-off icon-sun"></span>
+          <span class="swap-on icon-moon"></span>
+        </label>
       </div>
     </div>
   </header>
   <main>
-    <div>contacter moi</div>
+    <div>Contact</div>
   </main>
   <footer>
-    <div>Projet étudiant réalisé par Prénom Nom.
+    <div>Projet étudiant réalisé par Ammar Mrini.
       Techniques d'intégration multimédia, Collège Montmorency.
       Non affilié aux titulaires des droits.</div>
   </footer>
