@@ -1,13 +1,48 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3_projret_final_ammar_mrini_582-311</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>w3_projret_final_ammar_mrini_582-311</title>
+</head>
+
+<body>
+  <header class="max-w-3xl mx-auto p-8 grid gap-8 md:">
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <h1>Matifa</h1>>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="/index.html">Accueil</a></li>
+            <li><a href="/jeu.html">jeu</a></li>
+            <li><a href="/contact.html">contact</a></li>
+          </ul>
+        </div>
+        <a href="/index.html" class="btn btn-ghost text-xl">Matifa The old country</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="/index.html">Accueil</a></li>
+          <li><a href="/jeu.html">jeu</a></li>
+          <li><a href="/contact.html">contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <button class="btn" id="btn-lecture"><span class="icon-play"></span></button>
+      </div>
+    </div>
+  </header>
+  <main></main>
+  <footer>
+    <div>Projet étudiant réalisé par Prénom Nom.
+      Techniques d'intégration multimédia, Collège Montmorency.
+      Non affilié aux titulaires des droits.</div>
+  </footer>
+  <script type="module" src="./src/main.js"></script>
+</body>
+
 </html>
