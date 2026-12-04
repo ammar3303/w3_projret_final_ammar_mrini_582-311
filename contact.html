@@ -37,7 +37,29 @@
     </div>
   </header>
   <main>
-    <div>Contacter l'équipe</div>
+    <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
+    
+    <form id="formulaire-contact" class="grid w-full grid-rows-4 gap-4 justify-items-center items-center">
+
+      <label class="floating-label">
+        <span>Courriel</span>
+        <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Sujet</span>
+        <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Message</span>
+        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-color-base-content">Envoyer</button>
+
+      <div id="retour-envoi" role="alert"></div>
+    </form>
   </main>
   <footer>
     <div>Projet étudiant réalisé par Ammar Mrini.
