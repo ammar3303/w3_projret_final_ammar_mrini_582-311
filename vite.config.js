@@ -11,7 +11,6 @@ export default defineConfig({
         index: "index.html",
         jeu: "jeu.html",
         contact: "contact.html",
-        video: "video.html",
       },
     },
   },

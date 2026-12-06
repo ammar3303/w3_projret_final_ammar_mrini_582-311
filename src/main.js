@@ -1,6 +1,8 @@
 import "./style.css";
-import { gsapAnimations } from "./gsap.js";
 import "./contact.js";
+import "./galerie.js";
+import { gsapAnimations } from "./gsap.js";
+
 
 gsapAnimations();
 const musique = document.querySelector("#musique");

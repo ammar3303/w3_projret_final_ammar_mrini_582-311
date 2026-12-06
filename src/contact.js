@@ -3,7 +3,6 @@ import emailjs from "@emailjs/browser"
 const formulaire = document.querySelector("#formulaire-contact")
 
 if (formulaire) {
-  // Initialisation
   emailjs.init({ publicKey: "HUF1p5Zdi9l3e3l7m" })
 
   const SERVICE_ID = "service_sjhrk68"
@@ -13,13 +12,13 @@ if (formulaire) {
   const retour = document.querySelector("#retour-envoi")
 
   formulaire.addEventListener("submit", (event) => {
-    event.preventDefault() // évite le rechargement de la page
-    bouton.disabled = true // évite les envois en double
+    event.preventDefault() 
+    bouton.disabled = true 
 
     const templateParams = {
-      mon_sujet: formulaire.sujet.value,     // <input name="sujet">
-      mon_message: formulaire.message.value, // <textarea name="message">
-      email: formulaire.courriel.value,      // <input name="courriel">
+      mon_sujet: formulaire.sujet.value,    
+      mon_message: formulaire.message.value, 
+      email: formulaire.courriel.value,     
     }
 
     emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams)
