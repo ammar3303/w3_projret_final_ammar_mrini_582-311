@@ -3,8 +3,8 @@ import "./contact.js";
 import "./galerie.js";
 import { gsapAnimations } from "./gsap.js";
 
-
 gsapAnimations();
+const video = document.querySelector("#video");
 const musique = document.querySelector("#musique");
 const btnLecture = document.querySelector("#btn-lecture");
 
@@ -17,5 +17,13 @@ btnLecture.addEventListener("click", () => {
   } else {
     musique.pause();
     btnLecture.innerHTML = '<span class="icon-play"></span>';
+  }
+});
+
+video.addEventListener("click", () => {
+  if (video.paused) {
+    video.play();
+  } else {
+    video.pause();
   }
 });

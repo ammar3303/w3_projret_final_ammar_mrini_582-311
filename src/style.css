@@ -2,9 +2,55 @@
 @import "@fontsource-variable/libre-bodoni";
 @import "tailwindcss";
 @import "lucide-static/font/lucide.css";
+@import "tailwindcss";
 
 @plugin "daisyui" {
-  themes: luxury --default, retro;
+  themes: luxury --default, 1900;
+}
+
+@plugin "daisyui/theme" {
+  name: "1900";
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+
+
+  --color-base-100: oklch(98% 0.02 240);
+  --color-base-200: oklch(97% 0.071 103.193);
+  --color-base-300: oklch(90% 0.182 98.111);
+  --color-base-content: oklch(63% 0.237 25.331);
+  --color-primary: oklch(63% 0.237 25.331);
+  --color-primary-content: oklch(14% 0 0);
+  --color-secondary: oklch(53% 0.157 131.589);
+  --color-secondary-content: oklch(13% 0.028 261.692);
+  --color-accent: oklch(80% 0.114 19.571);
+  --color-accent-content: oklch(44% 0.177 26.899);
+  --color-neutral: oklch(85% 0.199 91.936);
+  --color-neutral-content: oklch(98% 0.01 240);
+  --color-info: oklch(50% 0.213 27.518);
+  --color-info-content: oklch(98% 0.003 247.858);
+  --color-success: oklch(64% 0.2 131.684);
+  --color-success-content: oklch(98% 0.031 120.757);
+  --color-warning: oklch(79% 0.184 86.047);
+  --color-warning-content: oklch(42% 0.095 57.708);
+  --color-error: oklch(63% 0.237 25.331);
+  --color-error-content: oklch(97% 0.013 17.38);
+
+  /* border radius */
+  --radius-selector: 1rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+
+  /* base sizes */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  /* border size */
+  --border: 1px;
+
+  /* effects */
+  --depth: 1;
+  --noise: 0;
 }
 
 @theme {
