@@ -7,15 +7,15 @@
   themes: luxury --default;
 }
 
-@plugin "daisyui/theme" {
+ @plugin "daisyui/theme" {
   name: "epoque1900";
   default: false;
   prefersdark: false;
   color-scheme: "light";
-  --color-base-100: oklch(90% 0.182 98.111);
+  --color-base-100: oklch(96% 0.059 95.617);
   --color-base-200: oklch(97% 0.071 103.193);
-  --color-base-300: oklch(90% 0.182 98.111);
-  --color-base-content: oklch(53.5% 0.370 43.800);
+  --color-base-300: oklch(96% 0.059 95.617);
+  --color-base-content: oklch(57% 0.245 27.325);
   --color-primary: oklch(63% 0.237 25.331);
   --color-primary-content: oklch(14% 0 0);
   --color-secondary: oklch(53% 0.157 131.589);
@@ -29,7 +29,7 @@
   --color-success: oklch(64% 0.2 131.684);
   --color-success-content: oklch(98% 0.031 120.757);
   --color-warning: oklch(79% 0.184 86.047);
-  --color-warning-content: oklch(42% 0.095 57.708);
+  --color-warning-content: oklch(30% 0.056 229.695);
   --color-error: oklch(63% 0.237 25.331);
   --color-error-content: oklch(97% 0.013 17.38);
   --radius-selector: 2rem;

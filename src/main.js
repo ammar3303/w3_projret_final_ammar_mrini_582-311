@@ -1,6 +1,7 @@
 import "./style.css";
 import "./contact.js";
 import "./galerie.js";
+import "./barba.js";
 import { gsapAnimations } from "./gsap.js";
 
 gsapAnimations();
@@ -20,10 +21,25 @@ btnLecture.addEventListener("click", () => {
   }
 });
 
-video.addEventListener("click", () => {
-  if (video.paused) {
-    video.play();
+if (video) {
+  video.addEventListener("click", () => {
+    if (video.paused) {
+      video.play();
+    } else {
+      video.pause();
+    }
+  });
+}
+
+const interrupteur = document.querySelector(".theme-controller");
+
+if (localStorage.getItem("theme") === "luxury") {
+  interrupteur.checked = true;
+}
+interrupteur.addEventListener("change", () => {
+  if (interrupteur.checked) {
+    localStorage.setItem("theme", "luxury");
   } else {
-    video.pause();
+    localStorage.setItem("theme", "epoque1900");
   }
 });

@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="/src/assets/images/logo.avif" />
 </head>
 
-<body>
+<body data-barba="wrapper">
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
@@ -24,7 +24,7 @@
         </ul>
       </div>
       <div class="navbar-end gap-2">
-        <button class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Lecture du son">
+        <button class="btn btn-ghost btn-circle" id="btn-lecture">
           <span class="icon-play"></span>
         </button>
 
@@ -35,38 +35,34 @@
         </label>
       </div>
     </div>
-  </header>
-  <main>
     <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
+  </header>
+  <main data-barba="container">
+    <fieldset
+      class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4 justify-items-center items-center">
+      <legend class="fieldset-legend">commentaire</legend>
 
-    <form id="formulaire-contact" class="grid w-full grid-rows-4 gap-4 justify-items-center items-center">
+      <label class="label">Courriel</label>
+      <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required />
 
-      <label class="floating-label">
-        <span>Courriel</span>
-        <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
-      </label>
+      <label class="label">Sujet</label>
+      <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required />
 
-      <label class="floating-label">
-        <span>Sujet</span>
-        <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
-      </label>
+      <label class="label">Message</label>
+      <input type="text" name="message" placeholder="Message" class="input w-full" required />
 
-      <label class="floating-label">
-        <span>Message</span>
-        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
-      </label>
-
-      <button type="submit" class="btn btn-color-base-content">Envoyer</button>
-
+      <button class="btn btn-neutral mt-4">Envoyer</button>
       <div id="retour-envoi" role="alert"></div>
-    </form>
+    </fieldset>
   </main>
-  <footer>
-    <div>Projet étudiant réalisé par Ammar Mrini.
-      Techniques d'intégration multimédia, Collège Montmorency.
-      Non affilié aux titulaires des droits.</div>
+  <footer class="footer sm:footer-horizontal bg-base-100 text-base-content p-4">
+    <nav>
+      <h6 class="footer-title">Projet étudiant réalisé par Ammar Mrini.</h6>
+      <h7 class="footer-title">Techniques d'intégration multimédia, Collège Montmorency.</h7>
+      <h8 class="footer-title">Non affilié aux titulaires des droits.</h8>
+    </nav>
   </footer>
-  <script type="module" src="./src/main.js"></script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 
 </html>

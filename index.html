@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="/src/assets/images/logo.avif" />
 </head>
 
-<body>
+<body data-barba="wrapper">
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
@@ -35,21 +35,80 @@
         </label>
       </div>
     </div>
-  </header>
-  <main class="max-w-3xl mx-auto p-8 grid gap-8">
     <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
-    <video id="video" src="src/assets/videos/mafia_the_old_country_trailer_de_lancement_ps5.mp4"></video>
-    <div class="flex flex-col gap-4">
-      <h1 class="text-3xl font-bold">Mafia: The Old Country</h1>
-      <p class="text-lg">Découvrez l'histoire captivante de la mafia dans les années 1960. Plongez dans un monde de
-        crime, de trahison et de loyauté.</p>
+  </header>
+  <main data-barba="container">
+    <div class="hero min-h-screen relative overflow-hidden">
+
+      <video id="video" class="absolute  w-full h-full object-cover"
+        src="src/assets/videos/mafia_the_old_country_trailer_de_lancement_ps5.mp4" autoplay muted loop playsinline>
+      </video>
+      <div class="hero-overlay relative"></div>
+      <div class="hero-content text-neutral-content text-center relative">
+        <div class="max-w-md">
+          <h1 class="mb-5 text-5xl font-bold texte-base-content">Mafia: The Old Country</h1>
+          <p class="mb-5">
+            Découvrez l'histoire captivante de la mafia dans les années 1960. Plongez dans un monde de
+            crime, de trahison et de loyauté.
+          </p>
+          <a href="/jeu.html" class="btn btn-neutral">Découvrir le jeu</a>
+          <section class="my-8 flex justify-center">
+            <article class="w-full max-w-md overflow-hidden rounded-lg bg-[#1b2838] text-[#c7d5e0] shadow-xl font-sans">
+              <img src="src/assets/images/mafia.avif" alt="mafia" loading="lazy" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p class="mb-4 text-[#acb2b8]">
+                  Découvrez les origines du crime organisé dans Mafia: The Old Country, une authentique histoire de la
+                  pègre dans la Sicile des années 1900. Tentez de survivre dans la peau d'Enzo Favara et prouvez votre
+                  valeur dans ce jeu d'action-aventure à la troisième personne.
+                </p>
+                <div class="space-y-1 text-xs">
+                  <div class="flex">
+                    <span class="w-44 uppercase text-[#556772]">Évaluations récentes :</span>
+                    <span class="text-[#66c0f4] font-medium">plutôt positives <span
+                        class="text-[#556772]">(283)</span></span>
+                  </div>
+                  <div class="flex">
+                    <span class="w-44 uppercase text-[#556772]">Évaluations en français :</span>
+                    <span class="text-[#66c0f4] font-medium">plutôt positives <span
+                        class="text-[#556772]">(544)</span></span>
+                  </div>
+                </div>
+                <div class="mt-3 flex text-xs">
+                  <span class="w-44 uppercase text-[#556772]">Date de parution :</span>
+                  <span class="text-[#8f98a0]">7 aout 2025</span>
+                </div>
+                <div class="mt-3 space-y-1 text-xs">
+                  <div class="flex">
+                    <span class="w-44 uppercase text-[#556772]">Développement :</span>
+                    <a href="https://2k.com/studios/hangar-13/" target="_blank" rel="noopener noreferrer"
+                      class="text-[#66c0f4] hover:underline">
+                      Hangar 13
+                    </a>
+                  </div>
+                  <div class="flex">
+                    <span class="w-44 uppercase text-[#556772]">Édition :</span>
+                    <a href="https://2k.com/games/mafia/the-old-country/" target="_blank" rel="noopener noreferrer"
+                      class="text-[#66c0f4] hover:underline">
+                      2K
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+        </div>
+      </div>
+    </div>
   </main>
-  <footer>
-    <div>Projet étudiant réalisé par Ammar Mrini.
-      Techniques d'intégration multimédia, Collège Montmorency.
-      Non affilié aux titulaires des droits.</div>
+  <footer class="footer sm:footer-horizontal bg-base-100 text-base-content p-4">
+    <nav>
+      <h6 class="footer-title">Projet étudiant réalisé par Ammar Mrini.</h6>
+      <h7 class="footer-title">Techniques d'intégration multimédia, Collège Montmorency.</h7>
+      <h8 class="footer-title">Non affilié aux titulaires des droits.</h8>
+    </nav>
   </footer>
-  <script type="module" src="./src/main.js"></script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 
 </html>

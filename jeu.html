@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="/src/assets/images/logo.avif" />
 </head>
 
-<body>
+<body data-barba="wrapper">
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
@@ -24,7 +24,7 @@
         </ul>
       </div>
       <div class="navbar-end gap-2">
-        <button class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Lecture du son">
+        <button class="btn btn-ghost btn-circle" id="btn-lecture">
           <span class="icon-play"></span>
         </button>
 
@@ -35,52 +35,60 @@
         </label>
       </div>
     </div>
-  </header>
-  <main>
     <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
-    
+  </header>
+  <main data-barba="container">
+
     <div id="galerie" class="grid grid-cols-3 gap-4">
 
-      <a href="public/capture/mafia_the_old_country_cesare.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_cesare_mini.avif" alt="..." loading="lazy"
+      <a href="public/capture/mafia_the_old_country_cesare.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_cesare_mini.avif" alt="Cesare" loading="lazy"
           class="rounded-box">
-        <div class="pswp-caption-content">Cesare</div>
+        <div class="badge badge-xl">Cesare</div>
       </a>
 
-      <a href="public/capture/mafia_the_old_country_don.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_don_mini.avif" alt="..." loading="lazy" class="rounded-box">
+      <a href="public/capture/mafia_the_old_country_don.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_don_mini.avif" alt="Don" loading="lazy" class="rounded-box">
         <div class="badge badge-xl">Don</div>
       </a>
 
-      <a href="public/capture/mafia_the_old_country_enzo.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_enzo_mini.avif" alt="..." loading="lazy" class="rounded-box">
+      <a href="public/capture/mafia_the_old_country_enzo.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_enzo_mini.avif" alt="Enzo" loading="lazy" class="rounded-box">
         <div class="badge badge-xl">Enzo</div>
       </a>
 
-      <a href="public/capture/mafia_the_old_country_isabella.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_isabella_mini.avif" alt="..." loading="lazy"
+      <a href="public/capture/mafia_the_old_country_isabella.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_isabella_mini.avif" alt="Isabella" loading="lazy"
           class="rounded-box">
         <div class="badge badge-xl">Isabella</div>
       </a>
 
-      <a href="public/capture/mafia_the_old_country_luca.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_luca_mini.avif" alt="..." loading="lazy" class="rounded-box">
+      <a href="public/capture/mafia_the_old_country_luca.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_luca_mini.avif" alt="Luca" loading="lazy" class="rounded-box">
         <div class="badge badge-xl">Luca</div>
       </a>
 
-      <a href="public/capture/mafia_the_old_country_tino.avif" data-pswp-width="1920" data-pswp-height="1080" class="grid justify-items-center gap-2">
-        <img src="src/assets/images/mafia_the_old_country_tino_mini.avif" alt="..." loading="lazy" class="rounded-box">
+      <a href="public/capture/mafia_the_old_country_tino.avif" data-pswp-width="1920" data-pswp-height="1080"
+        class="grid justify-items-center gap-2">
+        <img src="src/assets/images/mafia_the_old_country_tino_mini.avif" alt="Tino" loading="lazy" class="rounded-box">
         <div class="badge badge-xl">Tino</div>
       </a>
 
     </div>
   </main>
-  <footer>
-    <div>Projet étudiant réalisé par Ammar Mrini.
-      Techniques d'intégration multimédia, Collège Montmorency.
-      Non affilié aux titulaires des droits.</div>
+  <footer class="footer sm:footer-horizontal bg-base-100 text-base-content p-4">
+    <nav>
+      <h6 class="footer-title">Projet étudiant réalisé par Ammar Mrini.</h6>
+      <h7 class="footer-title">Techniques d'intégration multimédia, Collège Montmorency.</h7>
+      <h8 class="footer-title">Non affilié aux titulaires des droits.</h8>
+    </nav>
   </footer>
-  <script type="module" src="./src/main.js"></script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 
 </html>
