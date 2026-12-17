@@ -4,109 +4,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mafia the old country</title>
-  <link rel="icon" type="image/png" href="/src/assets/images/logo.avif" />
+  <title>Accueil | Mafia: The Old Country</title>
+  <link rel="icon" type="image/avif" href="/src/assets/images/logo.avif" />
 </head>
 
-<body data-barba="wrapper">
+<body data-barba="wrapper" class="flex min-h-screen flex-col font-texte">
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <a href="/index.html" id="logo">
-          <img id="image" src="/src/assets/images/logo.avif" alt="logo" class="h-10 w-auto" />
+        <details class="dropdown md:hidden" id="menu-mobile">
+          <summary class="btn btn-ghost btn-circle" aria-label="Ouvrir le menu">
+            <span class="icon-menu"></span>
+          </summary>
+          <ul class="menu dropdown-content z-10 w-48 rounded-box bg-base-200 shadow-sm">
+            <li><a href="./index.html" data-page="accueil" class="menu-active" aria-current="page">Accueil</a></li>
+            <li><a href="./jeu.html" data-page="jeu">Le jeu</a></li>
+            <li><a href="./contact.html" data-page="contact">Contact</a></li>
+          </ul>
+        </details>
+        <a href="./index.html" id="logo">
+          <img id="image" src="/src/assets/images/logo.avif" alt="Retour à l'accueil" class="h-10 w-auto" />
         </a>
       </div>
-      <div class="navbar-center">
+      <nav class="navbar-center hidden md:flex" aria-label="Navigation principale">
         <ul class="menu menu-horizontal gap-2 px-1">
-          <li><a href="/index.html" class="btn btn-ghost">Accueil</a></li>
-          <li><a href="/jeu.html" class="btn btn-ghost">Jeu</a></li>
-          <li><a href="/contact.html" class="btn btn-ghost">Contact</a></li>
+          <li><a href="./index.html" data-page="accueil" class="menu-active" aria-current="page">Accueil</a></li>
+          <li><a href="./jeu.html" data-page="jeu">Le jeu</a></li>
+          <li><a href="./contact.html" data-page="contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
       <div class="navbar-end gap-2">
-        <button class="btn btn-ghost btn-circle" id="btn-lecture">
+        <button type="button" class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Activer la musique">
           <span class="icon-play"></span>
         </button>
 
         <label class="swap swap-rotate btn btn-ghost btn-circle">
-          <input type="checkbox" class="theme-controller" value="epoque1900" />
+          <input type="checkbox" class="theme-controller" value="epoque1900" aria-label="Activer le thème clair" />
           <span class="swap-off icon-sun"></span>
           <span class="swap-on icon-moon"></span>
         </label>
       </div>
     </div>
-    <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
+    <audio id="musique" src="src/assets/audio/italian.mp3" loop preload="none"></audio>
   </header>
-  <main data-barba="container">
-    <div class="hero min-h-screen relative overflow-hidden">
-
-      <video id="video" class="absolute  w-full h-full object-cover"
-        src="src/assets/videos/mafia_3mo.webm" autoplay muted loop playsinline>
-      </video>
+  <main data-barba="container" data-barba-namespace="accueil" class="grow">
+    <!-- Hero : accroche et appel à l'action -->
+    <section class="hero min-h-screen relative overflow-hidden">
+      <video id="video" class="absolute w-full h-full object-cover" src="src/assets/videos/mafia_3mo.webm" autoplay
+        muted loop playsinline></video>
       <div class="hero-overlay relative"></div>
       <div class="hero-content text-neutral-content text-center relative">
-        <div class="max-w-md">
-          <h1 class="mb-5 text-5xl font-bold texte-base-content">Mafia: The Old Country</h1>
-          <p class="mb-5">
-            Découvrez l'histoire captivante de la mafia dans les années 1960. Plongez dans un monde de
+        <div class="max-w-2xl">
+          <h1 id="hero-titre" class="mb-5 text-4xl md:text-6xl font-bold font-titre">Mafia: The Old Country</h1>
+          <p id="hero-texte" class="mb-5 text-lg">
+            Découvrez l'histoire captivante de la mafia dans la Sicile des années 1900. Plongez dans un monde de
             crime, de trahison et de loyauté.
           </p>
-          <a href="/jeu.html" class="btn btn-neutral">Découvrir le jeu</a>
-          <section class="my-8 flex justify-center">
-            <article class="w-full max-w-md overflow-hidden rounded-lg bg-[#1b2838] text-[#c7d5e0] shadow-xl font-sans">
-              <img src="src/assets/images/mafia.avif" alt="mafia" loading="lazy" />
-              <div class="p-4 text-sm leading-relaxed">
-                <p class="mb-4 text-[#acb2b8]">
-                  Découvrez les origines du crime organisé dans Mafia: The Old Country, une authentique histoire de la
-                  pègre dans la Sicile des années 1900. Tentez de survivre dans la peau d'Enzo Favara et prouvez votre
-                  valeur dans ce jeu d'action-aventure à la troisième personne.
-                </p>
-                <div class="space-y-1 text-xs">
-                  <div class="flex">
-                    <span class="w-44 uppercase text-[#556772]">Évaluations récentes :</span>
-                    <span class="text-[#66c0f4] font-medium">plutôt positives <span
-                        class="text-[#556772]">(283)</span></span>
-                  </div>
-                  <div class="flex">
-                    <span class="w-44 uppercase text-[#556772]">Évaluations en français :</span>
-                    <span class="text-[#66c0f4] font-medium">plutôt positives <span
-                        class="text-[#556772]">(544)</span></span>
-                  </div>
-                </div>
-                <div class="mt-3 flex text-xs">
-                  <span class="w-44 uppercase text-[#556772]">Date de parution :</span>
-                  <span class="text-[#8f98a0]">7 aout 2025</span>
-                </div>
-                <div class="mt-3 space-y-1 text-xs">
-                  <div class="flex">
-                    <span class="w-44 uppercase text-[#556772]">Développement :</span>
-                    <a href="https://2k.com/studios/hangar-13/" target="_blank" rel="noopener noreferrer"
-                      class="text-[#66c0f4] hover:underline">
-                      Hangar 13
-                    </a>
-                  </div>
-                  <div class="flex">
-                    <span class="w-44 uppercase text-[#556772]">Édition :</span>
-                    <a href="https://2k.com/games/mafia/the-old-country/" target="_blank" rel="noopener noreferrer"
-                      class="text-[#66c0f4] hover:underline">
-                      2K
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </article>
-          </section>
-
+          <a href="./jeu.html" id="hero-bouton" class="btn btn-primary">Découvrir le jeu</a>
         </div>
       </div>
-    </div>
+    </section>
+
+    <!-- Lancement -->
+    <section id="lancement" aria-labelledby="titre-lancement" class="mx-auto max-w-6xl px-4 py-16">
+      <h2 id="titre-lancement" class="text-4xl font-bold font-titre text-center" data-anim="titre">Lancement</h2>
+
+      <div class="mt-10 flex justify-center" data-anim="cartes">
+        <dl class="stats stats-vertical md:stats-horizontal bg-base-200 text-center">
+          <div class="stat">
+            <dt class="stat-title">Date de sortie</dt>
+            <dd class="stat-value text-2xl">8 août 2025</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-title">Plateformes</dt>
+            <dd class="stat-value text-2xl">PC, PS5, Xbox Series</dd>
+          </div>
+        </dl>
+      </div>
+
+      <article class="card lg:card-side bg-base-200 card-border mt-10" data-anim="texte">
+        <figure class="lg:w-1/2">
+          <img src="src/assets/images/mafia.avif" alt="Illustration du jeu Mafia: The Old Country" loading="lazy" />
+        </figure>
+        <div class="card-body lg:w-1/2">
+          <p>
+            Découvrez les origines du crime organisé dans Mafia: The Old Country, une authentique histoire de la
+            pègre dans la Sicile des années 1900. Tentez de survivre dans la peau d'Enzo Favara et prouvez votre
+            valeur dans ce jeu d'action-aventure à la troisième personne.
+          </p>
+          <table class="table table-sm">
+            <tbody>
+              <tr>
+                <th scope="row">Évaluations récentes</th>
+                <td>plutôt positives (283)</td>
+              </tr>
+              <tr>
+                <th scope="row">Évaluations en français</th>
+                <td>plutôt positives (544)</td>
+              </tr>
+              <tr>
+                <th scope="row">Développement</th>
+                <td><a href="https://2k.com/studios/hangar-13/" target="_blank" rel="noopener noreferrer"
+                    class="link link-primary">Hangar 13</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Édition</th>
+                <td><a href="https://2k.com/games/mafia/the-old-country/" target="_blank" rel="noopener noreferrer"
+                    class="link link-primary">2K</a></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="card-actions justify-end">
+            <a href="https://store.steampowered.com/app/1941540/Mafia_The_Old_Country/" class="btn btn-primary">Voir la
+              page du jeu</a>
+          </div>
+        </div>
+      </article>
+    </section>
   </main>
-  <footer class="footer sm:footer-horizontal bg-base-100 text-base-content p-4">
-    <nav>
-      <h6 class="footer-title">Projet étudiant réalisé par Ammar Mrini.</h6>
-      <h7 class="footer-title">Techniques d'intégration multimédia, Collège Montmorency.</h7>
-      <h8 class="footer-title">Non affilié aux titulaires des droits.</h8>
-    </nav>
+  <footer class="footer footer-center bg-base-100 text-base-content p-4">
+    <div>
+      <p>Projet étudiant réalisé par Ammar Mrini.</p>
+      <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+      <p>Non affilié aux titulaires des droits.</p>
+    </div>
   </footer>
   <script type="module" src="/src/main.js"></script>
 </body>

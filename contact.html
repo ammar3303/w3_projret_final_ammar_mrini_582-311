@@ -4,62 +4,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mafia the old country</title>
-  <link rel="icon" type="image/png" href="/src/assets/images/logo.avif" />
+  <title>Contact | Mafia: The Old Country</title>
+  <link rel="icon" type="image/avif" href="/src/assets/images/logo.avif" />
 </head>
 
-<body data-barba="wrapper">
+<body data-barba="wrapper" class="flex min-h-screen flex-col font-texte">
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <a href="/index.html" id="logo">
-          <img id="image" src="/src/assets/images/logo.avif" alt="logo" class="h-10 w-auto" />
+        <details class="dropdown md:hidden" id="menu-mobile">
+          <summary class="btn btn-ghost btn-circle" aria-label="Ouvrir le menu">
+            <span class="icon-menu"></span>
+          </summary>
+          <ul class="menu dropdown-content z-10 w-48 rounded-box bg-base-200 shadow-sm">
+            <li><a href="./index.html" data-page="accueil">Accueil</a></li>
+            <li><a href="./jeu.html" data-page="jeu">Le jeu</a></li>
+            <li><a href="./contact.html" data-page="contact" class="menu-active" aria-current="page">Contact</a></li>
+          </ul>
+        </details>
+        <a href="./index.html" id="logo">
+          <img id="image" src="/src/assets/images/logo.avif" alt="Retour à l'accueil" class="h-10 w-auto" />
         </a>
       </div>
-      <div class="navbar-center">
+      <nav class="navbar-center hidden md:flex" aria-label="Navigation principale">
         <ul class="menu menu-horizontal gap-2 px-1">
-          <li><a href="/index.html" class="btn btn-ghost">Accueil</a></li>
-          <li><a href="/jeu.html" class="btn btn-ghost">Jeu</a></li>
-          <li><a href="/contact.html" class="btn btn-ghost">Contact</a></li>
+          <li><a href="./index.html" data-page="accueil">Accueil</a></li>
+          <li><a href="./jeu.html" data-page="jeu">Le jeu</a></li>
+          <li><a href="./contact.html" data-page="contact" class="menu-active" aria-current="page">Contact</a></li>
         </ul>
-      </div>
+      </nav>
       <div class="navbar-end gap-2">
-        <button class="btn btn-ghost btn-circle" id="btn-lecture">
+        <button type="button" class="btn btn-ghost btn-circle" id="btn-lecture" aria-label="Activer la musique">
           <span class="icon-play"></span>
         </button>
 
         <label class="swap swap-rotate btn btn-ghost btn-circle">
-          <input type="checkbox" class="theme-controller" value="epoque1900" />
+          <input type="checkbox" class="theme-controller" value="epoque1900" aria-label="Activer le thème clair" />
           <span class="swap-off icon-sun"></span>
           <span class="swap-on icon-moon"></span>
         </label>
       </div>
     </div>
-    <audio id="musique" src="src/assets/audio/italian.mp3"></audio>
+    <audio id="musique" src="src/assets/audio/italian.mp3" loop preload="none"></audio>
   </header>
-  <main data-barba="container">
-    <fieldset
-      class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4 justify-items-center items-center">
+  <main data-barba="container" data-barba-namespace="contact" class="grow">
+    <section aria-labelledby="titre-contact" class="mx-auto max-w-xl px-4 py-16">
+      <h1 id="titre-contact" class="text-4xl md:text-5xl font-bold font-titre text-center" data-anim="titre">Contact
+      </h1>
+      <p class="mt-6 text-center text-lg" data-anim="texte">Une question ou un commentaire sur le projet ? Écrivez-moi.
+      </p>
 
-      <label class="label">Courriel</label>
-      <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required />
+      <form id="formulaire-contact" class="card bg-base-200 card-border mt-10" data-anim="texte">
+        <fieldset class="fieldset p-6">
+          <label class="label" for="courriel">Courriel</label>
+          <input type="email" id="courriel" name="courriel" placeholder="nom@exemple.com" autocomplete="email"
+            class="input w-full" required />
 
-      <label class="label">Sujet</label>
-      <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required />
+          <label class="label" for="sujet">Sujet</label>
+          <input type="text" id="sujet" name="sujet" placeholder="Sujet" class="input w-full" required />
 
-      <label class="label">Message</label>
-      <input type="text" name="message" placeholder="Message" class="input w-full" required />
+          <label class="label" for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Message" rows="5" class="textarea w-full"
+            required></textarea>
 
-      <button class="btn btn-neutral mt-4">Envoyer</button>
-      <div id="retour-envoi" role="alert"></div>
-    </fieldset>
+          <button type="submit" class="btn btn-primary mt-4">Envoyer</button>
+          <div id="retour-envoi" role="status"></div>
+        </fieldset>
+      </form>
+    </section>
   </main>
-  <footer class="footer sm:footer-horizontal bg-base-100 text-base-content p-4">
-    <nav>
-      <h6 class="footer-title">Projet étudiant réalisé par Ammar Mrini.</h6>
-      <h7 class="footer-title">Techniques d'intégration multimédia, Collège Montmorency.</h7>
-      <h8 class="footer-title">Non affilié aux titulaires des droits.</h8>
-    </nav>
+  <footer class="footer footer-center bg-base-100 text-base-content p-4">
+    <div>
+      <p>Projet étudiant réalisé par Ammar Mrini.</p>
+      <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+      <p>Non affilié aux titulaires des droits.</p>
+    </div>
   </footer>
   <script type="module" src="/src/main.js"></script>
 </body>
