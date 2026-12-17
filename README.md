@@ -1,1 +1,1 @@
-j’ai utilisé l’AI dans le main.js, gsap.Js, Barbara.js 
+j’ai utilisé l’AI dans le main.js, gsap.Js, Barba.js 
