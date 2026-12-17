@@ -7,3 +7,19 @@ function initVideo() {
   video.muted = true;
   video.play().catch(() => {});
 }
+// Démarre tout ce qui dépend du contenu de <main> après chaque transition avec Barba.
+function initPage() {
+  initVideo();
+  initContact();
+  initGalerie();
+  gsapAnimations();
+}
+
+// Nettoie l'ancienne page avant d'afficher la nouvelle.
+function quitterPage() {
+  detruireGalerie();
+  arreterAnimations();
+}
+
+initPage();
+initBarba(initPage, quitterPage);
